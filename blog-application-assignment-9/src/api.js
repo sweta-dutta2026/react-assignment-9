@@ -14,7 +14,7 @@ const api = axios.create({
 });
 
 export const getBlogs = () =>
-  api.get("/blogs?_sort=createdAt&_order=desc");
+  api.get("/blogs");
 
 export const createBlog = (blog) =>
   api.post("/blogs", blog);
