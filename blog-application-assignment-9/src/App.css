@@ -185,3 +185,429 @@ h1, h2, h3, p { margin-top: 0; }
   .detail-content h2 { font-size: 30px; }
   .detail-meta { flex-wrap: wrap; }
 }
+/* =====================================
+   DARK MODE
+===================================== */
+
+.app-shell {
+  min-height: 100vh;
+  background: var(--paper);
+  color: var(--ink);
+  transition: background 0.3s ease, color 0.3s ease;
+}
+
+/* Theme toggle button */
+
+.topbar-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.theme-toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  padding: 10px 13px;
+  border: 1px solid var(--line);
+  border-radius: 7px;
+  background: transparent;
+  color: var(--ink);
+  font-size: 12px;
+  font-weight: 700;
+  transition: 0.2s ease;
+}
+
+.theme-toggle:hover {
+  border-color: var(--green);
+  color: var(--green);
+  transform: translateY(-1px);
+}
+
+/* Dark theme variables */
+
+.app-shell[data-theme="dark"] {
+  --ink: #e8eee8;
+  --muted: #a0aea5;
+  --green: #91b9a2;
+  --green-dark: #719b83;
+  --coral: #e99a82;
+  --paper: #151d19;
+  --line: #344139;
+
+  background: var(--paper);
+  color: var(--ink);
+}
+
+/* Header */
+
+.app-shell[data-theme="dark"] .topbar {
+  border-bottom-color: var(--line);
+}
+
+.app-shell[data-theme="dark"] .desktop-nav {
+  color: #a1aea5;
+}
+
+.app-shell[data-theme="dark"] .desktop-nav .nav-active {
+  color: var(--green);
+}
+
+.app-shell[data-theme="dark"] .theme-toggle {
+  color: var(--ink);
+  border-color: #46554a;
+}
+
+.app-shell[data-theme="dark"] .theme-toggle:hover {
+  background: #26372e;
+  color: #b4d9c1;
+}
+
+/* Hero section */
+
+.app-shell[data-theme="dark"] .hero-description {
+  color: #a7b3aa;
+}
+
+.app-shell[data-theme="dark"] .eyebrow {
+  color: var(--green);
+}
+
+.app-shell[data-theme="dark"] .hero-bottom {
+  color: #829187;
+}
+
+.app-shell[data-theme="dark"] .art-orbit {
+  border-color: #39483e;
+}
+
+.app-shell[data-theme="dark"] .art-card {
+  box-shadow: 0 22px 55px #00000055;
+}
+
+.app-shell[data-theme="dark"] .spark-two {
+  color: #9ab59b;
+}
+
+/* Stories section */
+
+.app-shell[data-theme="dark"] .stories-section {
+  background: #1c2721;
+}
+
+.app-shell[data-theme="dark"] .section-subtitle {
+  color: #a0aea5;
+}
+
+.app-shell[data-theme="dark"] .story-count strong {
+  color: var(--green);
+}
+
+.app-shell[data-theme="dark"] .story-count span {
+  color: #9aa99e;
+}
+
+.app-shell[data-theme="dark"] .category-chip {
+  background: #27342c;
+  color: #aebbb1;
+}
+
+.app-shell[data-theme="dark"] .category-chip:hover,
+.app-shell[data-theme="dark"] .category-chip.selected {
+  background: #354a3b;
+  color: #c4e1cd;
+  border-color: #506c56;
+}
+
+.app-shell[data-theme="dark"] .search-box {
+  background: #202c24;
+  border-color: #3b4b40;
+  color: #aab8ae;
+}
+
+.app-shell[data-theme="dark"] .search-box input {
+  color: var(--ink);
+}
+
+.app-shell[data-theme="dark"] .search-box input::placeholder {
+  color: #829187;
+}
+
+.app-shell[data-theme="dark"] .clear-search {
+  color: #aab8ae;
+}
+
+/* Blog cards */
+
+.app-shell[data-theme="dark"] .blog-card {
+  background: #253129;
+  border-color: #39483e;
+}
+
+.app-shell[data-theme="dark"] .blog-card:hover {
+  box-shadow: 0 15px 35px #00000035;
+}
+
+.app-shell[data-theme="dark"] .card-image {
+  background: #34443a;
+}
+
+.app-shell[data-theme="dark"] .image-placeholder {
+  color: #a1b4a5;
+}
+
+.app-shell[data-theme="dark"] .image-category {
+  background: #e3e9df;
+  color: #315f50;
+}
+
+.app-shell[data-theme="dark"] .card-meta {
+  color: #a0aea5;
+}
+
+.app-shell[data-theme="dark"] .card-title {
+  color: #edf2ed;
+}
+
+.app-shell[data-theme="dark"] .card-title:hover {
+  color: #a5cdb2;
+}
+
+.app-shell[data-theme="dark"] .card-excerpt {
+  color: #aab6ad;
+}
+
+.app-shell[data-theme="dark"] .card-footer {
+  border-top-color: #3b493f;
+}
+
+.app-shell[data-theme="dark"] .read-link {
+  color: #a5cdb2;
+}
+
+.app-shell[data-theme="dark"] .card-actions button,
+.app-shell[data-theme="dark"] .icon-button {
+  background: #2c3a31;
+  border-color: #46564a;
+  color: #c0ccc2;
+}
+
+.app-shell[data-theme="dark"] .card-actions button:hover {
+  color: #b4dfc1;
+  border-color: #759c80;
+}
+
+.app-shell[data-theme="dark"] .card-actions button:last-child:hover {
+  color: #f08e7c;
+  border-color: #a85e51;
+}
+
+/* Loading and empty states */
+
+.app-shell[data-theme="dark"] .loader {
+  border-color: #39483e;
+  border-top-color: #a5cdb2;
+}
+
+.app-shell[data-theme="dark"] .loading-state p,
+.app-shell[data-theme="dark"] .empty-state p {
+  color: #a0aea5;
+}
+
+.app-shell[data-theme="dark"] .empty-icon {
+  background: #34483a;
+  color: #b4d9c1;
+}
+
+.app-shell[data-theme="dark"] .empty-state h3 {
+  color: #e8eee8;
+}
+
+/* Notifications */
+
+.app-shell[data-theme="dark"] .notice {
+  color: #b9dfc2;
+  background: #263e2e;
+}
+
+.app-shell[data-theme="dark"] .error-banner {
+  color: #f0a495;
+  background: #442c28;
+}
+
+/* Closing section */
+
+.app-shell[data-theme="dark"] .closing-note {
+  background: #29392f;
+}
+
+.app-shell[data-theme="dark"] .closing-icon {
+  background: #527c61;
+  color: white;
+}
+
+.app-shell[data-theme="dark"] .closing-note button {
+  color: #b4d9c1;
+}
+
+/* Footer */
+
+.app-shell[data-theme="dark"] .footer {
+  border-top-color: var(--line);
+  color: #89998e;
+}
+
+.app-shell[data-theme="dark"] .footer-brand {
+  color: #e8eee8;
+}
+
+/* Modal backgrounds */
+
+.app-shell[data-theme="dark"] .modal-backdrop {
+  background: #050b08cc;
+}
+
+.app-shell[data-theme="dark"] .editor-modal,
+.app-shell[data-theme="dark"] .detail-modal {
+  background: #202c24;
+  color: #e8eee8;
+  box-shadow: 0 25px 80px #00000070;
+}
+
+.app-shell[data-theme="dark"] .modal-header h2,
+.app-shell[data-theme="dark"] .detail-content h2 {
+  color: #edf2ed;
+}
+
+.app-shell[data-theme="dark"] .editor-modal form label {
+  color: #c0cec3;
+}
+
+.app-shell[data-theme="dark"] .editor-modal input,
+.app-shell[data-theme="dark"] .editor-modal textarea,
+.app-shell[data-theme="dark"] .editor-modal select {
+  background: #18231c;
+  border-color: #405044;
+  color: #e8eee8;
+}
+
+.app-shell[data-theme="dark"] .editor-modal input::placeholder,
+.app-shell[data-theme="dark"] .editor-modal textarea::placeholder {
+  color: #819187;
+}
+
+.app-shell[data-theme="dark"] .editor-modal input:focus,
+.app-shell[data-theme="dark"] .editor-modal textarea:focus,
+.app-shell[data-theme="dark"] .editor-modal select:focus {
+  border-color: #83ae91;
+  box-shadow: 0 0 0 3px #83ae9125;
+}
+
+.app-shell[data-theme="dark"] .editor-modal select option {
+  background: #202c24;
+  color: #e8eee8;
+}
+
+.app-shell[data-theme="dark"] .word-counter {
+  color: #a0aea5;
+}
+
+.app-shell[data-theme="dark"] .word-counter.over-limit {
+  color: #f08e7c;
+}
+
+.app-shell[data-theme="dark"] .helper-text {
+  color: #9eada2;
+}
+
+.app-shell[data-theme="dark"] .inline-error {
+  background: #442c28;
+  color: #f0a495;
+}
+
+.app-shell[data-theme="dark"] .modal-actions {
+  border-top-color: #3b493f;
+}
+
+.app-shell[data-theme="dark"] .cancel-button {
+  background: #2c3a31;
+  border-color: #46564a;
+  color: #d1dbd2;
+}
+
+.app-shell[data-theme="dark"] .cancel-button:hover {
+  background: #35483a;
+}
+
+.app-shell[data-theme="dark"] .delete-button {
+  background: #3d2b29;
+  border-color: #69423c;
+  color: #f0a495;
+}
+
+/* Blog detail modal */
+
+.app-shell[data-theme="dark"] .detail-category {
+  background: #34483a;
+  color: #b4d9c1;
+}
+
+.app-shell[data-theme="dark"] .detail-meta {
+  color: #a0aea5;
+}
+
+.app-shell[data-theme="dark"] .detail-story {
+  color: #c2cec4;
+}
+
+.app-shell[data-theme="dark"] .video-link {
+  color: #b4d9c1;
+}
+
+.app-shell[data-theme="dark"] .detail-actions {
+  border-top-color: #3b493f;
+}
+
+.app-shell[data-theme="dark"] .detail-close {
+  background: #e8eee8;
+  color: #26372e;
+}
+
+/* Smooth theme transition */
+
+.app-shell,
+.app-shell .topbar,
+.app-shell .stories-section,
+.app-shell .blog-card,
+.app-shell .closing-note,
+.app-shell .footer,
+.app-shell .editor-modal,
+.app-shell .detail-modal,
+.app-shell .search-box,
+.app-shell .category-chip,
+.app-shell .theme-toggle {
+  transition:
+    background-color 0.3s ease,
+    color 0.3s ease,
+    border-color 0.3s ease;
+}
+
+/* Mobile layout for theme toggle */
+
+@media (max-width: 620px) {
+  .topbar-actions {
+    gap: 7px;
+  }
+
+  .theme-toggle {
+    padding: 9px;
+    gap: 5px;
+    font-size: 10px;
+  }
+
+  .top-create {
+    padding: 10px 11px;
+    font-size: 10px;
+  }
+}
