@@ -1,0 +1,34 @@
+{
+  "blogs": [
+    {
+      "id": "1",
+      "title": "Finding beauty in the everyday",
+      "author": "Maya Sen",
+      "category": "Lifestyle",
+      "content": "Some of the best moments in life arrive quietly. They live in the first cup of tea in the morning, a familiar song on the way home, or the warm light that finds its way through a window. We often wait for extraordinary experiences to feel inspired, while overlooking the small details that make ordinary days meaningful.\n\nPaying attention is a kind of practice. It asks us to slow down, notice what is around us, and give simple moments the space they deserve. A short walk, a conversation without distractions, or a few pages of a good book can become a welcome pause in a busy day.\n\nPerhaps a beautiful life is not made only of big milestones. Perhaps it is also made of the little things we choose to notice.",
+      "image": "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=1200&auto=format&fit=crop&q=85",
+      "video": "",
+      "createdAt": "2026-12-12T09:30:00.000Z"
+    },
+    {
+      "id": "2",
+      "title": "A slower way to explore a city",
+      "author": "Arjun Roy",
+      "category": "Travel",
+      "content": "A city reveals itself differently when you stop trying to see everything at once. Leave room in the itinerary for an unexpected lane, a neighbourhood café, or a conversation with someone who knows the area by heart.\n\nWalking is one of the simplest ways to understand a place. Notice the architecture, the markets, the sounds, and the small routines that give each neighbourhood its character. Take photographs, but remember to look up from the screen too.\n\nTravel does not always need to be a race between landmarks. Sometimes the most memorable part of a journey is the time you allowed yourself to wander.",
+      "image": "https://images.unsplash.com/photo-1519608487953-e999c86e7455?w=1200&auto=format&fit=crop&q=85",
+      "video": "",
+      "createdAt": "2026-12-10T14:15:00.000Z"
+    },
+    {
+      "id": "3",
+      "title": "Small habits, meaningful progress",
+      "author": "Riya Das",
+      "category": "Growth",
+      "content": "Big goals can feel intimidating when we focus only on the distance between where we are and where we want to be. Small habits make that distance easier to approach. Ten minutes of reading, a short revision session, or a little time spent practising a skill can add up over weeks and months.\n\nConsistency is not the same as perfection. Some days will be productive and others will not. The important thing is to return to the habit without turning one difficult day into a reason to give up.\n\nChoose a step that feels manageable, make it easy to repeat, and let progress build gradually.",
+      "image": "https://images.unsplash.com/photo-1499750310107-5fef28a66643?w=1200&auto=format&fit=crop&q=85",
+      "video": "",
+      "createdAt": "2026-12-08T08:00:00.000Z"
+    }
+  ]
+}
